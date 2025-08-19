@@ -5,13 +5,13 @@
 *.mov
 
 # ==== binary / build artifacts ====
-*.o
-*.a
-*.so
+# *.o
+# *.a
+# *.so
 /build/
 /dist/
-video_compressor/vid_compress
-video_compressor/video_compressor
+# video_compressor/vid_compress
+# video_compressor/video_compressor
 
 # editor/config lokal
 .vscode/
